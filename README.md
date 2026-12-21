@@ -122,8 +122,8 @@ Matching is **word-boundary** based and applies an inflection stoplist (`runtime
 
 | Tier | Price | Scans | Features |
 |------|-------|-------|----------|
-| Free | $0 | 5/month | Basic risk scan, CCS-signed reports, match-rate evidence with window |
-| Pro | $49/mo | Unlimited | Full census rule DB, manual review, compliance reports (SOC2, ISO42001), API access |
+| Free | contact us | 5/month | Basic risk scan, CCS-signed reports, match-rate evidence with window |
+| Pro | contact us | Unlimited | Full census rule DB, manual review, compliance reports (SOC2, ISO42001), API access |
 | Enterprise | Custom | Unlimited | Custom rules, on-premise, SLA (99.9%), dedicated support |
 
 **Free tier: no credit card required. Email verification required.**
